@@ -136,19 +136,19 @@ In the OpenType version, the same variant is available as stylistic alternative 
 
 #### Typesetting Scores in LilyPond
 
-Kievan Square Notation is fully supported in [LilyPond](http://www.lilypond.org/),
+Kievan Square Notation is fully supported in [LilyPond](https://lilypond.org/),
 which is a free music engraving program, devoted to producing the highest-quality sheet music 
 possible. To familiarize yourself with LilyPond, please see:
 
-* [Some examples of LilyPond at work](http://www.lilypond.org/examples.html)
+* [Some examples of LilyPond at work](https://lilypond.org/examples.html)
 
-* [The introduction to LilyPond](http://www.lilypond.org/text-input.html)
+* [The introduction to LilyPond](https://lilypond.org/text-input.html)
 
-* [The LilyPond manual](http://www.lilypond.org/manuals.html)
+* [The LilyPond manual](https://lilypond.org/manuals.html)
 
-* [How to typeset scores in square notation](http://www.lilypond.org/doc/v2.18/Documentation/notation/typesetting-kievan-square-notation)
+* [How to typeset scores in square notation](https://lilypond.org/doc/v2.18/Documentation/notation/typesetting-kievan-square-notation)
 
-* [Download the latest version of LilyPond](http://www.lilypond.org/download.html) to get started.
+* [Download the latest version of LilyPond](https://lilypond.org/download.html) to get started.
 
 Some examples of scores in square notation produced using LilyPond:
 

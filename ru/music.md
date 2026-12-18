@@ -144,25 +144,25 @@ css:
 #### Набор партитур в LilyPond
 
 Для набора партитур в Киевской квадратной нотации мы советуем пользоваться программой
-[LilyPond](http://www.lilypond.org/). Это -- свободная программа для набора
+[LilyPond](https://lilypond.org/). Это -- свободная программа для набора
 музыкальных партитур, причем она производит партитуры
 очень высокого качества оформления и типографики.
 
-* [Примеры партитур, набранных в LilyPond](http://www.lilypond.org/examples.html)
+* [Примеры партитур, набранных в LilyPond](https://lilypond.org/examples.html)
 
 * К сожалению, у программы нет документации на русском языке. 
-  Есть [введение](http://www.lilypond.org/text-input.html) 
-  и [документация](http://www.lilypond.org/manuals.html) на английском, а также
-  на [французском](http://lilypond.org/manuals.fr.html) и
-  [немецком](http://lilypond.org/manuals.de.html).
+  Есть [введение](https://lilypond.org/text-input.html) 
+  и [документация](https://lilypond.org/manuals.html) на английском, а также
+  на [французском](https://lilypond.org/manuals.fr.html) и
+  [немецком](https://lilypond.org/manuals.de.html).
 
 * Глава, посвященная набору Квадратной нотации доступна
- [по-английски](http://www.lilypond.org/doc/v2.18/Documentation/notation/typesetting-kievan-square-notation),
-  [по-немецки](http://www.lilypond.org/doc/v2.18/Documentation/notation/typesetting-kievan-square-notation.de.html)
-  или [по-французски](http://www.lilypond.org/doc/v2.18/Documentation/notation/typesetting-kievan-square-notation.fr.html)
+ [по-английски](https://lilypond.org/doc/v2.18/Documentation/notation/typesetting-kievan-square-notation),
+  [по-немецки](https://lilypond.org/doc/v2.18/Documentation/notation/typesetting-kievan-square-notation.de.html)
+  или [по-французски](https://lilypond.org/doc/v2.18/Documentation/notation/typesetting-kievan-square-notation.fr.html)
 
 * Чтобы начать работать с квадратной нотацией, 
-[скачайте самую свежую версию LilyPond](http://www.lilypond.org/download.html).
+[скачайте самую свежую версию LilyPond](https://lilypond.org/download.html).
 
 Несколько примеров партитур в квадратной нотации, набранных в LilyPond:
 

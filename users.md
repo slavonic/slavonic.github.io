@@ -30,7 +30,7 @@ The most versatile software for Church Slavonic is [LibreOffice](https://www.lib
   Church Slavonic [keyboard drivers for your operating system](keyboard.html).
 
 * If you have not already, upgrade LibreOffice to version 5.0 or later. You can download the 
-  [latest version from the Document Foundation](http://www.libreoffice.org/download/libreoffice-fresh/). While you can view and edit Church Slavonic text in LibreOffice 4 and earlier, you will not be able to take advantage 
+  [latest version from the Document Foundation](https://www.libreoffice.org/download/download-libreoffice/). While you can view and edit Church Slavonic text in LibreOffice 4 and earlier, you will not be able to take advantage 
   of spellchecking, hyphenation and other features.
 
 * Install the Church Slavonic Spelling and Hyphenation dictionaries. To do this, download 
@@ -101,13 +101,13 @@ Note the following limitations:
 As well, Microsoft still does not recognize Church Slavonic as a
 valid language, so hyphenation and spellchecking are 
 not available, even as third-party extensions.
-We suggest [using LibreOffice](https://www.libreoffice.org/download/libreoffice-fresh/) instead,
+We suggest [using LibreOffice](https://www.libreoffice.org/download/download-libreoffice/) instead,
 or complaining to [Microsoft Technical Support](https://support.microsoft.com/en-us/contactus).
 
 ### XeTeX and LuaTeX
 
 To work with Church Slavonic texts in TeX, you will need to use a modern Unicode-compatible TeX engine such as XeTeX or LuaTeX.
-Both are part of the [TeX Live distribution](https://www.tug.org/texlive/). If you have a complete TeX Live installation, you will have the `churchslavonic` package. This means that you can now type Church Slavonic texts using the standard commands of Polyglossia. The `churchslavonic` package offers additional macros for Cyrillic numerals, drop caps and other features. See the documentation for [Polyglossia](http://mirror.unl.edu/ctan/macros/latex/contrib/polyglossia/polyglossia.pdf) and [churchslavonic](http://ctan.altspu.ru/language/churchslavonic/churchslavonic-en.pdf) for details.
+Both are part of the [TeX Live distribution](https://www.tug.org/texlive/). If you have a complete TeX Live installation, you will have the `churchslavonic` package. This means that you can now type Church Slavonic texts using the standard commands of Polyglossia. The `churchslavonic` package offers additional macros for Cyrillic numerals, drop caps and other features. See the documentation for [Polyglossia](https://mirrors.ctan.org/macros/unicodetex/latex/polyglossia/doc/polyglossia.pdf) and [churchslavonic](http://ctan.altspu.ru/language/churchslavonic/churchslavonic-en.pdf) for details.
 
 * Here is a [sample TeX file](https://www.ponomar.net/files/sample.tex)
   and its [resulting PDF output](https://www.ponomar.net/files/sample.pdf) to get you started.
