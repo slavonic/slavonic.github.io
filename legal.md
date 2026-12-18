@@ -8,8 +8,8 @@ lang: en
 
 ### Licenses for fonts
 
-All fonts are free software, licensed under the [SIL Open Font License, version 1.1](http://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&id=OFL).
-Read the [SIL Open Font License FAQ](http://scripts.sil.org/cms/scripts/page.php?site_id=nrsi&item_id=OFL-FAQ_web)
+All fonts are free software, licensed under the [SIL Open Font License, version 1.1](https://openfontlicense.org/).
+Read the [SIL Open Font License FAQ](https://openfontlicense.org/ofl-faq/)
 for more information.
 
 ### Licenses for keyboard drivers, TeX packages and other software

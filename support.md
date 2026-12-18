@@ -44,17 +44,17 @@ software and fonts and for other question related to Church Slavonic typography.
 
 Various proposals submitted by the Slavonic Computing Initiative to the Unicode Consortium.
 
-* Y. Shardt and A. Andreev. [Proposal to Encode the Typikon Symbols in Unicode](http://std.dkuug.dk/jtc1/sc2/wg2/docs/n3772.pdf) [**Accepted**]
+* Y. Shardt and A. Andreev. [Proposal to Encode the Typikon Symbols in Unicode](https://www.unicode.org/wg2/docs/n3772.pdf) [**Accepted**]
 
-* Y. Shardt, N. Simmons and A. Andreev. [Proposal to Encode the Typikon Symbols in Unicode Part 2: Old-Rite Symbols](http://www.dkuug.dk/JTC1/SC2/WG2/docs/n3971.pdf) [**Accepted**]
+* Y. Shardt, N. Simmons and A. Andreev. [Proposal to Encode the Typikon Symbols in Unicode Part 2: Old-Rite Symbols](https://www.unicode.org/wg2/docs/n3971.pdf) [**Accepted**]
 
-* Y. Shardt, N. Simmons and A. Andreev. [Proposal to Encode Some Outsanding Early Cyrillic Characters in Unicode](http://www.dkuug.dk/JTC1/SC2/WG2/docs/n3974.pdf) [**Accepted**]
+* Y. Shardt, N. Simmons and A. Andreev. [Proposal to Encode Some Outsanding Early Cyrillic Characters in Unicode](https://www.unicode.org/wg2/docs/n3974.pdf) [**Accepted**]
 
-* A. Andreev, Y. Shardt, and N. Simmons. [Proposal to Encode the Mark's Chapter Glyph in Unicode](http://www.dkuug.dk/JTC1/SC2/WG2/docs/n3998.pdf) [**Accepted**]
+* A. Andreev, Y. Shardt, and N. Simmons. [Proposal to Encode the Mark's Chapter Glyph in Unicode](https://www.unicode.org/wg2/docs/n3998.pdf) [**Accepted**]
 
 * A. Andreev, Y. Shardt, and N. Simmons. [Proposal to Encode an Outsanding Early Cyrillic Character in Unicode](https://www.ponomar.net/files/letteref.pdf) [**Accepted**]
 
-* Y. Shardt, M. Chin, A. Andreev and D. Andersen [UC Berkeley](http://linguistics.berkeley.edu/sei/).
+* Y. Shardt, M. Chin, A. Andreev and D. Andersen [UC Berkeley](https://sei.berkeley.edu/).
   [Proposal to Encode Chinese Characters used to Transliterate Slavonic](https://www.ponomar.net/files/sinographs.pdf)
   [**Accepted**]
 

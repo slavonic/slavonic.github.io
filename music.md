@@ -106,10 +106,10 @@ Kievan (Square or Synodal) notation is a type of five-line musical notation
 used in the chantbooks of the Russian Orthodox Church. Variants of Kievan
 notation are also used in Prostopinje chantbooks of the Carpatho-Russians.
 
-* [A primer in Kievan notation](http://www.synaxis.info/psalom/research/simmons/Kievan_notation.pdf)
+* [A primer in Kievan notation](https://web.archive.org/web/20230123063447/http://www.synaxis.info/psalom/research/simmons/Kievan_notation.pdf)
 by Nikita Simmons
 
-* [The corpus of chantbooks in Kievan notation](http://seminaria.ru/raritet/quadsborn.htm)
+* [The corpus of chantbooks in Kievan notation](https://web.archive.org/web/20180317205441/http://www.seminaria.ru/raritet/quadsborn.htm)
 
 #### Entering Kievan notation symbols
 
@@ -117,7 +117,7 @@ Kievan Notation symbols have been encoded in Unicode (beginning with version 8.0
 in the Musical Symbols block at `U+1D1DE` and following. To enter Kievan Notation
 symbols in a text, you will need a font that supports these codepoints. We suggest:
 
-* [The free Musica font by George Douros](http://users.teilar.gr/~g1951d/);
+* [The free Musica font by George Douros](https://dn-works.com/ufas/);
 * [The free Bravura font](http://www.smufl.org/fonts/), part of the SMuFL standard; or
 * The Metasuprasl font, provided by the Slavonic Computining Initiative.
 
