@@ -163,7 +163,7 @@ lang: ru
 Если Вы работаете в TeX, разрабатываете сайты или пишите код, обратите внимание на [Visual Studio Code](https://code.visualstudio.com/) — свободный, кроссплатформенный редактор исходного кода. В нем удобно редактировать исходный код церковнославянских богослужебных текстов, которые хранятся в форматах [XML](https://github.com/slavonic/cu-books) и 
 [Markdown](https://github.com/slavonic/cumd). 
 
-  ![VS Code](https://www.ponomar.net/images/vscode.png)
+  ![VS Code](/images/vscode.png)
 
 Чтобы начать редактировать церковнославянский текст в Visual Studio Code:
 

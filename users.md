@@ -39,30 +39,30 @@ The most versatile software for Church Slavonic is [LibreOffice](https://www.lib
   Click the Add... button, and select the cu-lo.oxt file. When the License Agreement window opens, scroll to the end of 
   the license agreement text and click Accept.
 
-  ![install extension](https://www.ponomar.net/images/extension_install.png)
+  ![install extension](/images/extension_install.png)
 
 * To set the document text to Church Slavonic, select Options from the Tools menu. Under Language Settings, select Languages. 
   The Language Settings panel will appear. Under Default Languages for Documents, select Church Slavic. 
   If you need to number the pages of a document in Cyrillic numerals, you will also need to select Church Slavic under 
   Locale Setting.
 
-  ![locate setting](https://www.ponomar.net/images/locale_libreoffice.png)
+  ![locate setting](/images/locale_libreoffice.png)
 
 * To turn on hyphenation, select Paragraph from the Format menu. Click on the Text Flow tab. Under Hyphenation, 
   click Automatically.
 
-  ![enable hyphenation](https://www.ponomar.net/images/hyphenation_writer.png)
+  ![enable hyphenation](/images/hyphenation_writer.png)
   
 * To number your pages in Cyrillic numerals, click Page Number from the Insert menu. Then double-click the resulting 
   page number. The Edit Fields dialog will open. Under Format select Native Numbering and click OK. 
   (*Note*: the default locale must be set to Church Slavic for this to work.)
 
-  ![cyrillic page numbers](https://www.ponomar.net/images/native_number.png)
+  ![cyrillic page numbers](/images/native_number.png)
   
 * In LibreOffice Calc, you can sort data according to the Church Slavonic alphabetical order. To do this, select 
   Sort from the Data menu. Go to the Options tab. Under Language select Church Slavic.
 
-  ![sorting](https://www.ponomar.net/images/sort_calc.png)
+  ![sorting](/images/sort_calc.png)
   
 * The Slavonic Computing Initiative also provides the 
   [Church Slavonic Converter Extension](https://extensions.libreoffice.org/extensions/church-slavonic-converter).
@@ -148,7 +148,7 @@ If you use TeX, develop webistes, or write code, you will find [Visual Studio Co
 [XML](https://github.com/slavonic/cu-books) and 
 [Markdown](https://github.com/slavonic/cumd) formats. 
 
-  ![VS Code](https://www.ponomar.net/images/vscode.png)
+  ![VS Code](/images/vscode.png)
 
 To set up editing Church Slavonic texts in Visual Studio Code:
 

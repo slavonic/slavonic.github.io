@@ -34,7 +34,7 @@ If you like our work, consider making a donation to the Slavonic Computing Initi
 
 </div><div class="col-md-3 hidden-sm-down">
 
-![Sample Slavonic](https://www.ponomar.net/images/sample_page.png)
+![Sample Slavonic](/images/sample_page.png)
 {: .featurette-image }
 
 </div></div>

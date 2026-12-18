@@ -38,7 +38,7 @@ lang: ru
 
 </div><div class="col-md-3 hidden-sm-down">
 
-![Sample Slavonic](https://www.ponomar.net/images/sample_page.png)
+![Sample Slavonic](/images/sample_page.png)
 {: .featurette-image }
 
 </div></div>
