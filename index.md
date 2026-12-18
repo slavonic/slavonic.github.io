@@ -39,7 +39,7 @@ We also offer fonts and support for [Christian Palestinian Aramaic](/cpa.html).
 ### Get Texts
 
 Most of the existing Church Slavonic liturgical books are already digitized.
-Get them from the [Ponomar Library](https://www.ponomar.net/cgi-bin/maktabah.cgi).
+Get them from the [Ponomar Library](https://www.ponomar.net/maktabah/).
 
 </div><div class="col-md-4">
 
