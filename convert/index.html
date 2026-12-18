@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Church Slavonic encoding converter</title>
+<link rel="icon" type="image/x-icon" href="/favicon.ico">
+<link rel="stylesheet" href="https://slavonic.github.io/css/fonts.css" type="text/css">
+<style>
+  :root {
+    --paper:  #e6e4dc;
+    --panel:  #f5f4ef;
+    --ink:    #23201c;
+    --rubric: #a81d12;
+    --muted:  #7a756b;
+    --rule:   #c9c5b8;
+    --slavonic: "Ponomar Unicode", "Fedorovsk Unicode", "Noto Serif", Georgia, serif;
+    --legacy: ui-monospace, "DejaVu Sans Mono", Menlo, Consolas, monospace;
+    --ui: system-ui, -apple-system, "Segoe UI", sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--paper); color: var(--ink);
+    font-family: var(--ui); font-size: 15px; line-height: 1.5;
+  }
+  .wrap { max-width: 60rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+
+  header { margin-bottom: 1.75rem; }
+  h1 {
+    font-family: var(--slavonic); font-weight: 400;
+    font-size: 1.9rem; letter-spacing: .01em; margin: 0 0 .35rem;
+  }
+  .lede { color: var(--muted); max-width: 62ch; margin: 0; }
+  .lede a, .notes a { color: var(--ink); }
+
+  .field { margin-bottom: .5rem; }
+  label.h { display: block; font-size: .85rem; color: var(--muted); margin-bottom: .4rem; }
+
+  textarea, .out {
+    width: 100%; background: var(--panel); color: var(--ink);
+    border: 1px solid var(--rule); border-radius: 2px;
+    font-family: var(--slavonic); font-size: var(--textsize, 1.35rem);
+    line-height: 1.85; padding: .9rem 1rem; resize: vertical;
+  }
+  /* legacy encodings are plain ASCII/cp1251 text without their 8-bit fonts */
+  textarea.legacy, .out.legacy { font-family: var(--legacy); font-size: calc(var(--textsize, 1.35rem) * .8); }
+  textarea { min-height: 7.5rem; }
+  textarea:focus, .out:focus { outline: 2px solid var(--rubric); outline-offset: 1px; }
+  .out { min-height: 7.5rem; white-space: pre-wrap; overflow-wrap: anywhere; }
+
+  /* control strip sits between input and output: it is what transforms one into the other */
+  .controls {
+    display: flex; flex-wrap: wrap; gap: 1.25rem 2rem; align-items: flex-end;
+    padding: 1rem 0; margin: .75rem 0 1rem;
+    border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
+  }
+  .group { display: flex; flex-direction: column; gap: .4rem; }
+  .group > span { font-size: .85rem; color: var(--muted); }
+  .seg { display: flex; border: 1px solid var(--rule); border-radius: 2px; overflow: hidden; }
+  .seg button {
+    font: inherit; padding: .4rem .85rem; background: var(--panel);
+    border: 0; border-right: 1px solid var(--rule); cursor: pointer; color: var(--ink);
+  }
+  .seg button:last-child { border-right: 0; }
+  .seg button[aria-pressed="true"] { background: var(--rubric); color: #fff; }
+  .seg button:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+
+  input[type=range] { width: 8rem; accent-color: var(--rubric); }
+
+  .actions { display: flex; gap: .6rem; margin-top: .9rem; align-items: center; }
+  button.act {
+    font: inherit; padding: .5rem 1rem; cursor: pointer; color: var(--ink);
+    background: var(--panel); border: 1px solid var(--ink); border-radius: 2px;
+  }
+  button.act:hover { background: var(--ink); color: var(--paper); }
+  button.act:focus-visible { outline: 2px solid var(--rubric); outline-offset: 2px; }
+  .said { color: var(--rubric); font-size: .9rem; opacity: 0; }
+  .said.on { opacity: 1; }
+  @media (prefers-reduced-motion: no-preference) { .said { transition: opacity .18s; } }
+
+  .notes { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--rule);
+    font-size: .9rem; color: var(--muted); max-width: 68ch; }
+  .notes h2 { font-size: .95rem; color: var(--ink); margin: 1.25rem 0 .35rem; font-weight: 600; }
+  .notes h2:first-child { margin-top: 0; }
+  .notes p { margin: .35rem 0; }
+  .notes b { color: var(--ink); font-weight: 600; }
+  .notes code { font-family: var(--legacy); color: var(--ink); }
+  .notes .cu { font-family: var(--slavonic); color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <h1>Church Slavonic encoding converter</h1>
+    <p class="lede">
+      Converts Church Slavonic text between Unicode and two legacy encodings:
+      <a href="http://www.orthlib.ru/hip/">HIP</a> markup and the
+      <a href="http://irmologion.ru/ucsenc/ucslay8.html">UCS</a> 8-bit fonts
+      (Irmologion and other “ieUcs” fonts). Everything runs in your browser; nothing is uploaded.
+    </p>
+  </header>
+
+  <div class="field">
+    <label class="h" for="in" id="inlabel">Text in HIP</label>
+    <textarea id="in" class="legacy" spellcheck="false" autocomplete="off"></textarea>
+  </div>
+
+  <div class="controls">
+    <div class="group">
+      <span id="modelabel">Conversion</span>
+      <div class="seg" role="group" aria-labelledby="modelabel">
+        <button type="button" data-mode="hip"  aria-pressed="true">HIP → Unicode</button>
+        <button type="button" data-mode="ucs"  aria-pressed="false">UCS → Unicode</button>
+        <button type="button" data-mode="back" aria-pressed="false">Unicode → UCS</button>
+      </div>
+    </div>
+
+    <div class="group">
+      <span><label for="size">Text size</label></span>
+      <input type="range" id="size" min="14" max="34" value="22">
+    </div>
+  </div>
+
+  <div class="field">
+    <label class="h" for="out" id="outlabel">Text in Unicode</label>
+    <div class="out" id="out" tabindex="0" role="textbox" aria-readonly="true"
+         aria-live="polite"></div>
+    <div class="actions">
+      <button class="act" id="copy" type="button">Copy text</button>
+      <button class="act" id="save" type="button">Download .txt</button>
+      <span class="said" id="said" role="status"></span>
+    </div>
+  </div>
+
+  <div class="notes">
+    <h2>HIP</h2>
+    <p>HIP (HyperInvariant Presentation) writes Church Slavonic with ordinary
+      keyboard characters: <code>'</code> for the acute, <code>=</code> for the
+      breathing, <code>~</code> for the titlo, <code>&lt;о&gt;</code> for the wide
+      o, and so on. <code>и='же</code> becomes <span class="cu">и҆́же</span>.
+      Conversion is one way, to Unicode.</p>
+
+    <h2>UCS</h2>
+    <p>UCS is the 8-bit encoding of the Irmologion family of fonts, where Latin
+      letters, digits and punctuation stand for Slavonic letters and diacritics.
+      Text typed in those fonts looks like nonsense in any other font:
+      <code>и4же</code> is <span class="cu">и҆́же</span>. Paste it here as it is.</p>
+    <p><b>Unicode → UCS</b> goes back the other way, for setting new text in an
+      old UCS font. Where several UCS characters stand for the same mark (the titlo
+      is <code>&amp;</code>, <code>7</code> and <code>\</code>), the first is used.
+      UCS has no place for some modern letters: it uses <code>я</code> for
+      <span class="cu">ꙗ</span> and <code>ё</code> for <span class="cu">ѣ́</span>.</p>
+
+    <h2>Files</h2>
+    <p>For whole files, use the command-line converters in the
+      <a href="https://github.com/typiconman/Perl-Lingua-CU">Lingua::CU</a> Perl module,
+      from which these converters are ported.</p>
+  </div>
+
+</div>
+<script type="module" src="./app.js"></script>
+</body>
+</html>

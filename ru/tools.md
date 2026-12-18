@@ -44,11 +44,11 @@ lang: ru
 Преобразователи из различных исторических кодовых таблицы в Юникод:
 
 * Преобразователь [HIP](http://orthlib.ru/hip/) -> Юникод
-  [веб интерфейс](https://www.ponomar.net/cgi-bin/hip2utf.cgi) | 
+  [веб интерфейс](/convert/) | 
  [или как самостоятельная программа в пакете Lingua::CU::Scripts](https://github.com/typiconman/Perl-Lingua-CU)
 
 * Преобразователь [Ирмологий](http://irmologion.ru/ucsenc.html#atop) -> Юникод
-  [веб интерфейс](https://www.ponomar.net/cgi-bin/ucs2utf.cgi) |
+  [веб интерфейс](/convert/#ucs) |
  [или как самостоятельная программа в пакете Lingua::CU::Scripts](https://github.com/typiconman/Perl-Lingua-CU)
 
 * Расширение преобразователей для LibreOffice 3 и старше

@@ -36,10 +36,10 @@ The web fonts are distributed under the SIL Open Font License; see the [legal pa
 
 Converters for converting Church Slavonic texts into Unicode from various legacy codepages.
 
-* [HIP](http://orthlib.ru/hip/) to Unicode converter [Web interface](https://www.ponomar.net/cgi-bin/hip2utf.cgi) |
+* [HIP](http://orthlib.ru/hip/) to Unicode converter [Web interface](/convert/) |
   [Standalone through Lingua::CU::Scripts](https://github.com/typiconman/Perl-Lingua-CU) module
 
-* [Irmologion](http://irmologion.ru/) to Unicode converter [Web interface](https://www.ponomar.net/cgi-bin/ucs2utf.cgi) |
+* [Irmologion](http://irmologion.ru/) to Unicode converter [Web interface](/convert/#ucs) |
    [Standalone through Lingua::CU::Scripts](https://github.com/typiconman/Perl-Lingua-CU) module
 
 * [Church Slavonic converter Extension for LibreOffice 3.0 and higher](https://extensions.libreoffice.org/extensions/church-slavonic-converter)
