@@ -20,7 +20,7 @@ Read the font's [documentation](cpa_documentation.html) for more information.
 ### Licenses and Technical Information
 
 Fonts are provided in OpenType-CFF (PostScript) format (with OTF extension) or in TrueType format (with TTF extension). Generally you should download and install the OpenType font (with OTF extension) for most purposes; the TrueType font (with TTF extension) is needed for older systems that do not support OTF fonts or in web applications where a smaller file size is desirable. The fonts are licensed under the SIL Open Font License. More information [is indicated on the legal page](legal.html).
-Questions can be addressed to the [SCI-Users mailing list](https://ponomar.net/mailman/listinfo/sci-users_ponomar.net) (with discussion in English, Russian or any other Slavic language).
+Questions can be addressed to the [SCI-Users mailing list](https://lists.ponomar.net/mailman3/postorius/lists/sci-users.lists.ponomar.net/) (with discussion in English, Russian or any other Slavic language).
 
 ### Please support our work
 

@@ -110,7 +110,7 @@ lang: ru
 и поэтому нет возможности в MS Office установить словари для переноса слов или проверки орфографии, даже предоставленные другими разработчиками. Для этого функционала мы рекомендуем использовать свободную программу [LibreOffice](https://www.libreoffice.org/download/download-libreoffice/).
 Наконец, обратите внимание, что старые версии Microsoft Windows (напр., XP, Vista) и старые версии Office (напр., XP) не поддерживают диакритические символы для кириллического текста, так что церковнославянский текст в принципе не может правильно отображаться в этих версиях. Это является недостатком Windows, а не наших шрифтов, так что
 проверьте Вашу версию Windows и Office перед тем, как [писать в форум
-поддержки](https://ponomar.net/mailman/listinfo/sci-users_ponomar.net).
+поддержки](https://lists.ponomar.net/mailman3/postorius/lists/sci-users.lists.ponomar.net/).
 
 ### XeTeX и LuaTeX
 
@@ -202,5 +202,5 @@ Keyboard](https://marketplace.visualstudio.com/items?itemName=pgmmpk.vscode-chur
 
 ### Мне нужна помощь!
 
-Обратитесь в список рассылки [SCI-Users](https://ponomar.net/mailman/listinfo/sci-users_ponomar.net) (по-русски или по-английски).
+Обратитесь в список рассылки [SCI-Users](https://lists.ponomar.net/mailman3/postorius/lists/sci-users.lists.ponomar.net/) (по-русски или по-английски).
 

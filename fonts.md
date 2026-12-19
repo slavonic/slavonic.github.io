@@ -185,7 +185,7 @@ Fonts are provided in OpenType-CFF (PostScript) format (with OTF extension) or i
 
 The fonts are licensed under the SIL Open Font License. More information [is indicated on the legal page](legal.html).
 Questions can be addressed to the [SCI-Users mailing 
-list](https://ponomar.net/mailman/listinfo/sci-users_ponomar.net) (with discussion in English, Russian or any other Slavic language).
+list](https://lists.ponomar.net/mailman3/postorius/lists/sci-users.lists.ponomar.net/) (with discussion in English, Russian or any other Slavic language).
 
 ### Please support our work
 

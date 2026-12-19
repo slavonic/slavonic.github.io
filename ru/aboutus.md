@@ -26,7 +26,7 @@ lang: ru
 
 * [Никита Симмонс](http://www.synaxis.info/). Музыковед и разработчик шрифтов. Независимый исследователь.
 
-[Свяжитесь с нами](https://www.ponomar.net/mailman/listinfo/sci-users_ponomar.net)
+[Свяжитесь с нами](https://lists.ponomar.net/mailman3/postorius/lists/sci-users.lists.ponomar.net/)
 чтобы принять участие в работе Инициативной группы.
 
 ### Поддержать нашу работу

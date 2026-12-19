@@ -21,7 +21,7 @@ The project depends entirely on the work of volunteers like you.
 
 * [Nikita Simmons](http://www.synaxis.info/). Independent researcher, musicologist and font designer.
 
-[Contact us](https://www.ponomar.net/mailman/listinfo/sci-users_ponomar.net)
+[Contact us](https://lists.ponomar.net/mailman3/postorius/lists/sci-users.lists.ponomar.net/)
 to join the Slavonic Computing Initiative.
 
 ### Support our work

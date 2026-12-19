@@ -188,5 +188,5 @@ Tables of Church Slavonic letters and other symbols are available in the documen
 ### I need help!
 
 If you are having difficulties, all questions may be addressed to 
-the [SCI-Users mailing list](https://ponomar.net/mailman/listinfo/sci-users_ponomar.net).
+the [SCI-Users mailing list](https://lists.ponomar.net/mailman3/postorius/lists/sci-users.lists.ponomar.net/).
 
